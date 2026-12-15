@@ -12,4 +12,4 @@ loto <- aws.s3::s3read_using(
   opts = list("region" = "")
 )
 
-readRDS("loto_201911.csv")
+View(loto)
