@@ -3,7 +3,7 @@ library(aws.s3)
 bucket_name <- "mlv"
 file_path <- "s3://mlv/diffusion/projet/input/loto_201911.csv"
 
-loto <- aws.s3::s3read_using(
+loto_raw <- aws.s3::s3read_using(
   FUN = readr::read_delim,
   delim = ";",
   object = file_path,
@@ -12,4 +12,3 @@ loto <- aws.s3::s3read_using(
   opts = list("region" = "")
 )
 
-View(loto)
