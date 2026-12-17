@@ -1,7 +1,10 @@
 # projet-stat-1a-groupe-42
 Projet statistique de première année 
 
-\# Gagner au Loto 🍀 et remplir ma piscine de pièces d'or 🪙
+Les conditions de vie et les activités physiques sont-elles associ´ees au bien-être et aux performances scolaires ?
+\# Tutrice : nadege.juillard@natixis.com
+\# Charger de TR : sylvie.blanc@insee.fr
+
 
 ## Présentation
 
