@@ -1,22 +1,38 @@
-# Point Hebdo - Projet Picsou
+# Point Hebdo - Projet Stat
 
-Date : Mardi 15 décembre 2026
-Semaine n° 1
+Date : Jeudi 17 décembre 2026
 
-## Tâches réalisées cette semaine
+## Tâches à réalisées pour les vacances de Noël
 
-### Françoise 1h30
+### Coordinateur : Kyllian
 
-- [x] Créer le dépôt distant sur GitHub
-- [x] Mise à jour du README WIP (Work In Progress)
-- [ ] Création du point hebdo n°1 WIP (Work In Progress)
+- [] S'acclimater avec le jeu de données 
+- [] Vérifier qu'on branle pas rien ._. (Mettre des deadlines pour les tâches de chacun, vérifier que chacun a bien avancé sur ses tâches, etc.)
+- [] Commencer à réfléchir au cahier des charges (critère de réussite, objectifs, etc.)
 
-### Jacques-Henri 0h00
+### Référent Méthodologie : Mehdi
 
-- ràs (rien à signaler)
+- [] S'acclimater avec le jeu de données 
+- [] Se renseigner sur les méthodes statistiques utilisées dans l'étude d'Harvard 
+- [] Choisir les méthodes de statistiques descriptive à utiliser pour notre premiere étude
 
-## Backlog
+### Référent Données : Paulin
 
-- [ ] Mettre en place renv
-- [ ] Script d'import des données
-- [ ] Premières analyses
+- [] S'acclimater avec le jeu de données
+- [] Mettre le jeu de données sur GitHub
+- [] Nettoyer en gros le jeu de données (supprimer les colonnes inutiles, supprimer les lignes avec des valeurs manquantes, etc.)
+
+
+### Référent Rapport : Mathis
+
+- [] S'acclimater avec le jeu de données 
+- [] Faire le plan du premier rapport pour le 5 janvier (Quarto pllsss)
+
+
+### Objectif 5 janvier 
+
+- [] Se renseigner sur l'étude d'Harvard 
+- [] Faire un premier rapport avec une étude descriptive du jeu de données
+- [] Regarder les variables qui seront intéressntes pour notre étude
+
+
