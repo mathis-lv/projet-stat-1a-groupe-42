@@ -4,6 +4,8 @@ Date : Jeudi 17 décembre 2026
 
 ## Tâches à réalisées pour les vacances de Noël
 
+organiser meeting 2e semaines vacances pour se mettre d'accord sur les variables à utiliser et le référence bibliographiques
+
 ### Coordinateur : Kyllian
 
 - [] S'acclimater avec le jeu de données 
