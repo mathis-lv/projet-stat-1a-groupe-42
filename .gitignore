@@ -40,8 +40,32 @@ vignettes/*.pdf
 .Renviron
 .env
 
-# pkgdown site
-docs/
+# --- Projet de statistique 1A, groupe 42 ---
+
+# Données. La base complète (stu_qqq.rds, environ 700 Mo) ne doit jamais entrer dans le dépôt.
+# Seul l'extrait France peut être versionné (décision du 21/12/2026, voir docs/decisions.md).
+*.rds
+*.rda
+*.sav
+*.sas7bdat
+*.parquet
+/data/raw/*
+!/data/raw/.gitkeep
+!/data/raw/stu_qqq_france.rds
+/data/derived/*
+!/data/derived/.gitkeep
+
+# Sous-produits de Quarto et de LaTeX
+.quarto/
+*_files/
+*.html
+*.aux
+*.log
+*.toc
+
+# Fichiers du système
+.DS_Store
+Thumbs.db
 
 # translation temp files
 po/*~
